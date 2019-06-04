@@ -23,10 +23,10 @@ Au total : **/120**
 
 ### Documents : **/20**
 
-  - diagramme de paquetage \[sur 2 points\] 
-  - diagramme de classes \[sur 8 points\]
+  - diagramme de paquetage \[sur 2 points\] [Doissier des Doc](https://github.com/thomasxd24/GestionCaisseInterBDE/tree/master/Documents) 
+  - diagramme de classes \[sur 8 points\] [Doissier des Doc](https://github.com/thomasxd24/GestionCaisseInterBDE/tree/master/Documents) 
   - diagramme de séquence (sur quelques cas particuliers) \[sur 2
-    points\]
+    points\]  [Doissier des Doc](https://github.com/thomasxd24/GestionCaisseInterBDE/tree/master/Documents) 
   - description écrite de l’architecture (dont patrons de conception,
     dépendances…) \[sur 8 points\]
   - Note : chaque diagramme doit être accompagné de notes et d’une
@@ -34,13 +34,13 @@ Au total : **/120**
 
 ### Programmation : **/20**
 
-  - bases (classes, structures, instances, …) \[sur 2 points\] 1,5
-  - abstraction (héritage, interfaces, polymorphisme) \[sur 3 points\] 1
-  - collections simples (tableaux, listes…) \[sur 2 points\] 2
-  - collections avancées (dictionnaires) \[sur 2 points\] 
-  - encapsulation \[sur 5 points\] 4
-  - tests (fonctionnels et/ou unitaires) \[sur 4 points\] 
-  - LINQ \[sur 1 point\] 
+  - bases (classes, structures, instances, …) \[sur 2 points\] [Le projet](https://github.com/thomasxd24/GestionCaisseInterBDE)
+  - abstraction (héritage, interfaces, polymorphisme) \[sur 3 points\] [La structure de Persistance](https://github.com/thomasxd24/GestionCaisseInterBDE/tree/master/iut.GestionCaisseInterBDE.Persistance)
+  - collections simples (tableaux, listes…) \[sur 2 points\] [Collection](https://github.com/thomasxd24/GestionCaisseInterBDE/search?p=2&q=cOLLECTION&unscoped_q=COLLECTION)
+  - collections avancées (dictionnaires) \[sur 2 points\] [SQL](https://github.com/thomasxd24/GestionCaisseInterBDE/blob/master/iut.GestionCaisseInterBDE.Persistance/SQLPersistance.cs#L108) 
+  - encapsulation \[sur 5 points\] [Model](https://github.com/thomasxd24/GestionCaisseInterBDE/tree/master/iut.GestionCaisseInterBDE.Models)
+  - tests (fonctionnels et/ou unitaires) \[sur 4 points\] [Test](https://github.com/thomasxd24/GestionCaisseInterBDE/tree/master/iut.GestionCaisseInterBDE.Test)
+  - LINQ \[sur 1 point\] [EntityFramework](https://github.com/thomasxd24/GestionCaisseInterBDE/blob/master/iut.GestionCaisseInterBDE.Persistance/EFPersistance.cs)
   - évènements (cf. module IHM) \[sur 1 point\] 
 
 ## IHM : Interface Homme-Machine (XAML, WPF)
@@ -58,11 +58,11 @@ Au total : **/120**
 
   - XAML :
       - répartition dans l’espace (layout des vues et usercontrols)
-        \[sur 2 points\] 1,5
+        \[sur 2 points\] [Vue](https://github.com/thomasxd24/GestionCaisseInterBDE/tree/master/iut.GestionCaisseInterBDE.Wpf/Views)
       - utilisation des controls (vues et usercontrols) \[sur 1 point\]
-        0,5
-      - ressources, styles \[sur 2 points\] 1,5 
-      - DataTemplate (locaux et globaux) \[sur 2 points\] 1
+        [Vue](https://github.com/thomasxd24/GestionCaisseInterBDE/tree/master/iut.GestionCaisseInterBDE.Wpf/Views)
+      - ressources, styles \[sur 2 points\] [LoginDialog](https://github.com/thomasxd24/GestionCaisseInterBDE/blob/eddd8b55a60d68819a8a7ef8526b51163cb11a83/iut.GestionCaisseInterBDE.Wpf/Views/UserControls/LoginDialog.xaml#L9) 
+      - DataTemplate (locaux et globaux) \[sur 2 points\] [Globaux](https://github.com/thomasxd24/GestionCaisseInterBDE/blob/master/iut.GestionCaisseInterBDE.Wpf/Views/CaisseScreen.xaml#L18)
       - gestion d’évènements sur la vue \[sur 2 points\] 2
       - gestion d’évènements depuis le métier (notifications) \[sur 2
         points\] 2

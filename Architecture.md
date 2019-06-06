@@ -16,5 +16,7 @@ Ici La logique de la gestion de panier est dans le CaisseViewModel, et il envoie
 On voit bien que la vue ne sait pas la modele et que c'est ViewModel que fait la logique et communiquer avec la modele. Et que a la fin ceux sont les notification qui permet de mettre a jour la vue.
 
 
+### Singleton
 
+Pour ce projet, nous avons également utilisé patron de conceptions singleton, Le but de ce patron est de garder une unique instance d'un classe. Ici comme nous avons des Collection des modeles, Il est important de garder une Collection des modele soit unique et pourront etre manipulé par les ViewModel.
 

@@ -1,6 +1,5 @@
 # GestionCaisseInterBDE
 
-
 [![Build status](https://ci.appveyor.com/api/projects/status/6dtoxtowx2tsad4e?svg=true)](https://ci.appveyor.com/project/thomasxd24/gestioncaisseinterbde)
 
 Bienvenue au Wiki de Gestion Caisse Inter-BDE! Ici vous retrouverez tous les références du projet dont les diagrams et les schémas a votre droit.

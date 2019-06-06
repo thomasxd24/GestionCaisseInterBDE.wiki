@@ -3,7 +3,7 @@
 
 [![Build status](https://ci.appveyor.com/api/projects/status/6dtoxtowx2tsad4e?svg=true)](https://ci.appveyor.com/project/thomasxd24/gestioncaisseinterbde)
 
-Bienvenue au Wiki de Gestion Caisse Inter-BDE! Ici vous retrouverez tous les références du projet dont les diagrams et les schémas.
+Bienvenue au Wiki de Gestion Caisse Inter-BDE! Ici vous retrouverez tous les références du projet dont les diagrams et les schémas a votre droit.
 
 Ce projet est open source et CI avec appveyor: https://ci.appveyor.com/project/thomasxd24/gestioncaisseinterbde
 
@@ -12,7 +12,7 @@ Artifact: https://ci.appveyor.com/project/thomasxd24/gestioncaisseinterbde/build
 
 Vous pouvez télécharger l'application ici: https://github.com/thomasxd24/GestionCaisseInterBDE/releases
 
-## Description de Context
+## Description de Contexte
 
 La gestion des consommations dans le BDE est très important. Le logiciel qui a été mise en place est trop obsolete. Pour cela, j'ai décidé de refaire un logiciel de gestion caisse pour l'inter-BDE. Le but de ce logiciel est de gerer les ventes pour chaque BDE ainsi de gerer les stock des consommations afin de prévoir des réapprovisionnemnt. Dans ce projet, on vise a donner un maximum de accessibilité au utilisateur et un contrôle complet du logiciel. Ce logiciel vise principalement au membre des BDE mais il n'est pas exclude de prévoir une interface pour la publique. 
 
@@ -22,5 +22,7 @@ Il y a 2 roles qui utilise ce logiciel:
 
 ### Fonctionalité
 * **Multi-BDE**: Ce logiciel a été concu pour l'utilisation au seins de plusieur BDE, chaque BDE auront leur compte. Mais la gestion des produits sont commun.
-* 
+* **Gestion des tickets**: Les administrateur pourront annuler les tickets créé et les voir.
+* **Interface simple a utiliser**: L'interface graphique est est personnalisable pour chaque utilisateur. Simple et facile de mettre en main.
+* **Aspect technique modulable** (Voir [Description de l'artitechture](fd)): Le code a été pensé pour le maintien assez facile et accessible.
 

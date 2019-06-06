@@ -31,3 +31,11 @@ Et si on veut changer en Entity Framework:
      IPersistance db = new EFPersistance();
 
 Seul l'initialisation change.
+
+## Dependances
+Nous avons des dépendances dans ce projet qui est gere par NuGet. Voici leur utilitié dans le projet:
+
+* [MahApps](https://github.com/MahApps/MahApps.Metro) : Il s'agit d'un dependance graphique. Son Theme et les buttons nous permettent d'avoir une interface graphique qui est tres propre (Nous sommes pas des designer!) C'est le coeur de la vue.
+* [MySQL](https://www.nuget.org/packages/MySql.Data/) et [SQLite](https://system.data.sqlite.org/index.html/doc/trunk/www/index.wiki) : Ceux sont deux technique de base de donnée. MySQL a besoins d'un serveur alors que SQLite depends d;un fichier. Grace au Stragie, On a pu mettre en place les deux sans souci avec 2 stratégie different.
+* **Entity Framework** : Nous avons tenté d'utiliser EF. Il s'agit une technologie de base de donnée qui tien compte de modele. On a pas pu la mettre en place complètement car manque de temp. Mais dans la proche futur il sera implémenté.
+* [AutoUpdater.NET](https://github.com/ravibpatel/AutoUpdater.NET) : C'est un classe de librarie qui facilite la mise a jour de logiciel. Il fait la partie de la deploiement.

@@ -13,3 +13,8 @@ Ici La logique de la gestion de panier est dans le CaisseViewModel, et il envoie
 
 ![](https://i.imgur.com/ftjyTt5.png)
 
+On voit bien que la vue ne sait pas la modele et que c'est ViewModel que fait la logique et communiquer avec la modele. Et que a la fin ceux sont les notification qui permet de mettre a jour la vue.
+
+
+
+

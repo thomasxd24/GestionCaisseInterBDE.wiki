@@ -20,3 +20,14 @@ On voit bien que la vue ne sait pas la modele et que c'est ViewModel que fait la
 
 Pour ce projet, nous avons également utilisé patron de conceptions singleton, Le but de ce patron est de garder une unique instance d'un classe. Ici comme nous avons des Collection des modeles, Il est important de garder une Collection des modele soit unique et pourront etre manipulé par les ViewModel.
 
+### Strageie
+Pour la partie persistance, nous avons adopté le patron de conception stratégie. Ce patron de conception nous permet de d'avoir plusieurs stratégie (Ici les type de base de donnée). On a une interface qui implement les méthodes pour faire marcher, et suivant les type de base donnée nous adopter notre definition.
+
+Donc par exemple si nous voulons utiliser Sqlite , il suffit d'initaliser la variable comme ceci:
+
+     IPersistance db = new SQLPersistance(new SQLiteDatabase($"Data Source=./bde.db"));
+Et si on veut changer en Entity Framework:
+
+     IPersistance db = new EFPersistance();
+
+Seul l'initialisation change.

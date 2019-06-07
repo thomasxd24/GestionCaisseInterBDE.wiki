@@ -25,5 +25,5 @@ Il y a 2 roles qui utilise ce logiciel:
 * **Multi-BDE**: Ce logiciel a été concu pour l'utilisation au seins de plusieur BDE, chaque BDE auront leur compte. Mais la gestion des produits sont commun.
 * **Gestion des tickets**: Les administrateur pourront annuler les tickets créé et les voir.
 * **Interface simple a utiliser**: L'interface graphique est est personnalisable pour chaque utilisateur. Simple et facile de mettre en main.
-* **Aspect technique modulable** (Voir [Description de l'architechture]()): Le code a été pensé pour le maintien assez facile et accessible.
+* **Aspect technique modulable** (Voir [Description de l'architechture](Architecture)): Le code a été pensé pour le maintien assez facile et accessible.
 

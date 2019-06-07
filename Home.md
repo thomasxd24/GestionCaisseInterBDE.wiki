@@ -19,6 +19,8 @@ Il y a 2 roles qui utilise ce logiciel:
 * **Membres des BDE** : Leur utilisation principale de ce logiciel s'agit d'enregistrer les ventes dans le logiciel afin de calculer les benefices pour chaque BDE. Ils ne pourront pas gérer les produits ainsi que les comptes.
 * **Administrateur**: Ils ont le contrôle complet du logiciel, par exemple la gestion des produits et l;annulation des tickets. Ils heritent les droits de membre de BDE car ils font egalement partie de BDE.
 
+## Peronna a faire,pourquoi c mieux
+
 ### Fonctionalité
 * **Multi-BDE**: Ce logiciel a été concu pour l'utilisation au seins de plusieur BDE, chaque BDE auront leur compte. Mais la gestion des produits sont commun.
 * **Gestion des tickets**: Les administrateur pourront annuler les tickets créé et les voir.

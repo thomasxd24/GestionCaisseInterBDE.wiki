@@ -28,7 +28,7 @@ Au total : **/120**
   - diagramme de séquence (sur quelques cas particuliers) \[sur 2
     points\]  [Doissier des Doc](https://github.com/thomasxd24/GestionCaisseInterBDE/tree/master/Documents) 
   - description écrite de l’architecture (dont patrons de conception,
-    dépendances…) \[sur 8 points\]
+    dépendances…) \[sur 8 points\] 6
   - Note : chaque diagramme doit être accompagné de notes et d’une
     description écrite.
 

@@ -4,7 +4,7 @@ Ce projet propose un code structuré et modulable, il est concu pour avoir un ma
 * **Persistance**: Ici nous retrouve tous les définition de différent persistance. Comme nous avons différent type de persistance, il est important de le séparer avec la vue et le modele.
 * **Utilities**: Il s'agit un projet où on retrouve les Helper, ou des classe de base. Par exemple `Crypto` qui calcule le md5 ou bien `ColorPicker` qui donnent un couleur randoné. Ceux sont des classes qui pourront être utilisé par plusieur projet.
 * **Wpf**: C'est effectivement la vue de l'application. Il est séparé de la modele et la persistance mais il en dépends beaucoup.
-* **Test** : C'est ici que on a tous les tests
+* **Test** : C'est ici que on a tous les unit tests pour notre vue principalement.
 
 Pour rendre le code plus lisible,nous avons utilisé plusieur pattern et patron de conception:
 ### Pattern MVVM

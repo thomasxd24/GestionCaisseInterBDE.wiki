@@ -1,7 +1,10 @@
 ## Architecture
-Ce projet propose un code structuré et modulable, il est concu pour avoir un maximum de customization pour la maintien du code. 
-
-**_TODO: Comment on a decoupé le projet_**
+Ce projet propose un code structuré et modulable, il est concu pour avoir un maximum de customization pour la maintien du code. C'est pour cela que nous avons découpé le projet en plusieur projet:
+* **Models**: C'est ici que toutes nos models seront défini, il permet separer avec la vue et la persistance. Comme il est independant (en forme de dll) On pourra également l'utiliser allieur que ce projet, par exemple un projet console.
+* **Persistance**: Ici nous retrouve tous les définition de différent persistance. Comme nous avons différent type de persistance, il est important de le séparer avec la vue et le modele.
+* **Utilities**: Il s'agit un projet où on retrouve les Helper, ou des classe de base. Par exemple `Crypto` qui calcule le md5 ou bien `ColorPicker` qui donnent un couleur randoné. Ceux sont des classes qui pourront être utilisé par plusieur projet.
+* **Wpf**: C'est effectivement la vue de l'application. Il est séparé de la modele et la persistance mais il en dépends beaucoup.
+* **Test** : C'est ici que on a tous les tests
 
 Pour rendre le code plus lisible,nous avons utilisé plusieur pattern et patron de conception:
 ### Pattern MVVM
@@ -30,9 +33,7 @@ Notre implementation de Singleton est légerement modifié par rapport au implem
 Et que aprés si nous souhaitons de l'utiliser ce persistance, il faut d'appeler GetInstance pour avoir l'instance:
 
     IPersistance persistance =  Singleton<IPersistance>.GetInstance();
-En effet il faut s'assurer d'abord que le singleton de ce type est bien 
-_**Exemple**_
-
+En effet il faut s'assurer d'abord que le singleton de ce type est bien initialisé
 ### Strageie
 Pour la partie persistance, nous avons adopté le patron de conception stratégie. Le Stratégie permet aux algorithmes d'évoluer indépendamment des clients qui les utilisent. Dans notre projet on l'utilise pour avoir plusieur définition pour un alorgithm suivant le type de base de donnée.  On a une interface commune à tous les algorithmes représentés. Et on a des classes qui implémente l'algorithme, en utilisant l'interface Stratégie.
 

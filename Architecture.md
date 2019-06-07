@@ -3,7 +3,7 @@ Ce projet propose un code structuré et modulable, il est concu pour avoir un ma
 
 **_TODO: Comment on a decoupé le projet_**
 
-Pour cela, nous avons utilisé plusieur pattern et patron de conception:
+Pour rendre le code plus lisible,nous avons utilisé plusieur pattern et patron de conception:
 ### Pattern MVVM
 MVVM est un patron de conception pour les applications qui nesscite une interface graphique pour communiquer avec l'utilisateur. Un MVVM est composé de Modèle, Vue et Vue-Modèle. Ce pattern a spécialement été conçu pour améliorer la séparation entre les données et la vue qui les affichent.
 
@@ -20,11 +20,21 @@ On voit bien que la vue ne sait pas la modele et que c'est ViewModel que fait la
 
 ### Singleton
 
-Pour ce projet, nous avons également utilisé patron de conceptions singleton, Le but de ce patron est de garder une unique instance d'un classe. Ici comme nous avons des Collection des modeles, Il est important de garder une Collection des modele soit unique et pourront etre manipulé par les ViewModel.
+Pour ce projet, nous avons également utilisé patron de conceptions singleton, Le but de ce patron est de garder une unique instance d'un classe. Il garantir qu'une classe n'a qu'une seule instance et fournir un point d'accès de type global à cette classe.
+
+Dans notre exemple, nous l'avons utilisé pour avoir une instance unique de notre persistance, et également notre evenement. Ainsi nous avons une instance centrale des evenement ainsi que la persistance. Il n'aura pas 2 persistance qui coexiste en meme temp.
+
+Notre implementation de Singleton est légerement modifié par rapport au implementation classique. Comme nous avons des IPersistance , il faut alors l'initialiser le singleton comme ceci:
+
+    Singleton<IPersistance>.SetInstance(db);
+Et que aprés si nous souhaitons de l'utiliser ce persistance, il faut d'appeler GetInstance pour avoir l'instance:
+
+    IPersistance persistance =  Singleton<IPersistance>.GetInstance();
+En effet il faut s'assurer d'abord que le singleton de ce type est bien 
 _**Exemple**_
 
 ### Strageie
-Pour la partie persistance, nous avons adopté le patron de conception stratégie. Ce patron de conception nous permet de d'avoir plusieurs stratégie (Ici les type de base de donnée). On a une interface qui implement les méthodes pour faire marcher, et suivant les type de base donnée nous adopter notre definition.
+Pour la partie persistance, nous avons adopté le patron de conception stratégie. Le Stratégie permet aux algorithmes d'évoluer indépendamment des clients qui les utilisent. Dans notre projet on l'utilise pour avoir plusieur définition pour un alorgithm suivant le type de base de donnée.  On a une interface commune à tous les algorithmes représentés. Et on a des classes qui implémente l'algorithme, en utilisant l'interface Stratégie.
 
 Donc par exemple si nous voulons utiliser Sqlite , il suffit d'initaliser la variable comme ceci:
 

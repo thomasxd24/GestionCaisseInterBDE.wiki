@@ -1,6 +1,8 @@
 ## Architecture
 Ce projet propose un code structuré et modulable, il est concu pour avoir un maximum de customization pour la maintien du code. 
 
+**_TODO: Comment on a decoupé le projet_**
+
 Pour cela, nous avons utilisé plusieur pattern et patron de conception:
 ### Pattern MVVM
 MVVM est un patron de conception pour les applications qui nesscite une interface graphique pour communiquer avec l'utilisateur. Un MVVM est composé de Modèle, Vue et Vue-Modèle. Ce pattern a spécialement été conçu pour améliorer la séparation entre les données et la vue qui les affichent.
@@ -19,6 +21,7 @@ On voit bien que la vue ne sait pas la modele et que c'est ViewModel que fait la
 ### Singleton
 
 Pour ce projet, nous avons également utilisé patron de conceptions singleton, Le but de ce patron est de garder une unique instance d'un classe. Ici comme nous avons des Collection des modeles, Il est important de garder une Collection des modele soit unique et pourront etre manipulé par les ViewModel.
+_**Exemple**_
 
 ### Strageie
 Pour la partie persistance, nous avons adopté le patron de conception stratégie. Ce patron de conception nous permet de d'avoir plusieurs stratégie (Ici les type de base de donnée). On a une interface qui implement les méthodes pour faire marcher, et suivant les type de base donnée nous adopter notre definition.

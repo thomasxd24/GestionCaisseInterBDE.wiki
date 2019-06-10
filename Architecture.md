@@ -6,7 +6,9 @@ Ce projet propose un code structuré et modulable, il est concu pour avoir un ma
 * **Wpf**: C'est effectivement la vue de l'application. Il est séparé de la modele et la persistance mais il en dépends beaucoup.
 * **Test** : C'est ici que on a tous les unit tests pour notre vue principalement.
 
-Pour rendre le code plus lisible,nous avons utilisé plusieur pattern et patron de conception:
+Nous pensons que notre logiciel est mieux que le logiciel car tout d'abord, celui-ci permet de moduler la persistance, c'est-a-dire qu'on peut interchanger les type de stockage (SQL,JSON) sans souci. En terme d'appearance, il est également plus propre. Enfin, il est très facilement a utiliser et accessible.
+
+Pour rendre le code plus lisible, Nous avons utilisé plusieur pattern et patron de conception:
 ### Pattern MVVM
 MVVM est un patron de conception pour les applications qui nesscite une interface graphique pour communiquer avec l'utilisateur. Un MVVM est composé de Modèle, Vue et Vue-Modèle. Ce pattern a spécialement été conçu pour améliorer la séparation entre les données et la vue qui les affichent.
 

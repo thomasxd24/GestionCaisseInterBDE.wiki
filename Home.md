@@ -22,9 +22,9 @@ Il y a 2 roles qui utilise ce logiciel:
 Nous pensons que notre logiciel est mieux que le logiciel car tout d'abord, celui-ci permet de moduler la persistance, c'est-a-dire qu'on peut interchanger les type de stockage (SQL,JSON) sans souci. En terme d'appearance, il est également plus propre. Enfin, il est très facilement a utiliser et accessible.
 
 
-# Peronna
+### Peronna
 
-### Fonctionalité
+## Fonctionalité
 * **Multi-BDE**: Ce logiciel a été concu pour l'utilisation au seins de plusieur BDE, chaque BDE auront leur compte. Mais la gestion des produits sont commun.
 * **Gestion des tickets**: Les administrateur pourront annuler les tickets créé et les voir.
 * **Interface simple a utiliser**: L'interface graphique est est personnalisable pour chaque utilisateur. Simple et facile de mettre en main.

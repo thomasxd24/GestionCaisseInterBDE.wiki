@@ -19,7 +19,10 @@ Il y a 2 roles qui utilise ce logiciel:
 * **Membres des BDE** : Leur utilisation principale de ce logiciel s'agit d'enregistrer les ventes dans le logiciel afin de calculer les benefices pour chaque BDE. Ils ne pourront pas gérer les produits ainsi que les comptes.
 * **Administrateur**: Ils ont le contrôle complet du logiciel, par exemple la gestion des produits et l;annulation des tickets. Ils heritent les droits de membre de BDE car ils font egalement partie de BDE.
 
-## Peronna a faire,pourquoi c mieux
+Nous pensons que notre logiciel est mieux que le logiciel car tout d'abord, celui-ci permet de moduler la persistance, c'est-a-dire qu'on peut interchanger les type de stockage (SQL,JSON) sans souci. En terme d'appearance, il est également plus propre. Enfin, il est très facilement a utiliser et accessible.
+
+
+# Peronna
 
 ### Fonctionalité
 * **Multi-BDE**: Ce logiciel a été concu pour l'utilisation au seins de plusieur BDE, chaque BDE auront leur compte. Mais la gestion des produits sont commun.

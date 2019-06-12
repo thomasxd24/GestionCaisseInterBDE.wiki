@@ -23,6 +23,72 @@ Nous pensons que notre logiciel est mieux que le logiciel car tout d'abord, celu
 
 
 ### Peronna
+**Christine**
+<table class="tg">
+  <tr>
+    <td class="tg-0lax" rowspan="7"><img width="300"src="https://pbs.twimg.com/profile_images/1103801093782495232/BeF6bRph.jpg" /></th>
+    <td class="tg-0lax">Fonction</th>
+    <td class="tg-0lax">Membre BDE Informatique</th>
+  </tr>
+  <tr>
+    <td class="tg-0lax">Age</td>
+    <td class="tg-0lax">19</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">Citation</td>
+    <td class="tg-0lax">“Soyez rapide sans vous presser.” - John Wooden</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">Personalité</td>
+    <td class="tg-0lax"> <li>Terminer les choses au plus vite possible</li>
+  <li>N'aime pas les travail ennuyant</li>
+  <li>Aime bien le rose</li>
+<li>Comprends rien au informatique</li>
+</td></tr>
+
+<tr>
+    <td class="tg-0lax">Ce que logiciel <br>lui permet de faire</td>
+    <td class="tg-0lax">
+<li>Simple à utiliser, pas besoins de savoir grand chose</li>
+<li>Encaisser une ticket à 2 clic</li>
+<li>Theme personalisé (Rose)</li>
+</td>
+  </tr>
+</table>
+
+**Lucie**
+<table class="tg">
+  <tr>
+    <td class="tg-0lax" rowspan="7"><img width="300" src="https://i.redd.it/ntir5fpcdpg21.jpg" /></th>
+    <td class="tg-0lax">Fonction</th>
+    <td class="tg-0lax">Président BDE Bio</th>
+  </tr>
+  <tr>
+    <td class="tg-0lax">Age</td>
+    <td class="tg-0lax">20</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">Citation</td>
+    <td class="tg-0lax">“Qui contrôle le passé contrôle l'avenir.” - Aldous Huxley </td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">Personalité</td>
+    <td class="tg-0lax"> <li>Terminer les choses au plus vite possible</li>
+  <li>N'aime pas les travail ennuyant</li>
+  <li>Aime bien le rose</li>
+<li>Comprends rien au informatique</li>
+</td></tr>
+
+<tr>
+    <td class="tg-0lax">Ce que logiciel <br>lui permet de faire</td>
+    <td class="tg-0lax">
+<li>Simple à utiliser, pas besoins de savoir grand chose</li>
+<li>Encaisser une ticket à 2 clic</li>
+<li>Theme personalisé (Rose)</li>
+</td>
+  </tr>
+</table>
+
 
 ## Fonctionalité
 * **Multi-BDE**: Ce logiciel a été concu pour l'utilisation au seins de plusieur BDE, chaque BDE auront leur compte. Mais la gestion des produits sont commun.

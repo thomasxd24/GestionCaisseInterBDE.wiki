@@ -26,7 +26,7 @@ Nous pensons que notre logiciel est mieux que le logiciel car tout d'abord, celu
 **Christine**
 <table class="tg">
   <tr>
-    <td class="tg-0lax" rowspan="7"><img width="300"src="https://pbs.twimg.com/profile_images/1103801093782495232/BeF6bRph.jpg" /></th>
+    <td class="tg-0lax" rowspan="7"><img width="400"src="https://pbs.twimg.com/profile_images/1103801093782495232/BeF6bRph.jpg" /></th>
     <td class="tg-0lax">Fonction</th>
     <td class="tg-0lax">Membre BDE Informatique</th>
   </tr>
@@ -59,7 +59,7 @@ Nous pensons que notre logiciel est mieux que le logiciel car tout d'abord, celu
 **Lucie**
 <table class="tg">
   <tr>
-    <td class="tg-0lax" rowspan="7"><img width="300" src="https://i.redd.it/ntir5fpcdpg21.jpg" /></th>
+    <td class="tg-0lax" rowspan="7"><img width="400" src="https://i.redd.it/ntir5fpcdpg21.jpg" /></th>
     <td class="tg-0lax">Fonction</th>
     <td class="tg-0lax">Président BDE Bio</th>
   </tr>
@@ -73,18 +73,18 @@ Nous pensons que notre logiciel est mieux que le logiciel car tout d'abord, celu
   </tr>
   <tr>
     <td class="tg-0lax">Personalité</td>
-    <td class="tg-0lax"> <li>Terminer les choses au plus vite possible</li>
-  <li>N'aime pas les travail ennuyant</li>
-  <li>Aime bien le rose</li>
-<li>Comprends rien au informatique</li>
+    <td class="tg-0lax"> <li>Il faut gérer tout</li>
+  <li>Tout doit etre entre nos mains</li>
+  <li>Aime bien le Bleu</li>
+<li>Adore comprendre les choses and chercher</li>
 </td></tr>
 
 <tr>
     <td class="tg-0lax">Ce que logiciel <br>lui permet de faire</td>
     <td class="tg-0lax">
-<li>Simple à utiliser, pas besoins de savoir grand chose</li>
-<li>Encaisser une ticket à 2 clic</li>
-<li>Theme personalisé (Rose)</li>
+<li>Une interface compact et simple à naviguer </li>
+<li>Données controlés par les administrateur</li>
+<li>Séparation des droits</li>
 </td>
   </tr>
 </table>

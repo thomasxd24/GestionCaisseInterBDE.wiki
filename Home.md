@@ -30,3 +30,8 @@ Nous pensons que notre logiciel est mieux que le logiciel car tout d'abord, celu
 * **Interface simple a utiliser**: L'interface graphique est est personnalisable pour chaque utilisateur. Simple et facile de mettre en main.
 * **Aspect technique modulable** (Voir [Description de l'architechture](Architecture)): Le code a été pensé pour le maintien assez facile et accessible.
 
+### Autre ajout
+* Mode édition pour les produits
+* Mode Arc en ciel
+* Mise à jour automatique
+

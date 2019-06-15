@@ -2,6 +2,8 @@
 
 [![Build status](https://ci.appveyor.com/api/projects/status/6dtoxtowx2tsad4e?svg=true)](https://ci.appveyor.com/project/thomasxd24/gestioncaisseinterbde)
 
+[Video de présentation](https://youtu.be/Q89sYziddTY)
+
 Bienvenue au Wiki de Gestion Caisse Inter-BDE! Ici vous retrouverez tous les références du projet dont les diagrams et les schémas a votre droit.
 
 Ce projet est open source et CI avec appveyor: https://ci.appveyor.com/project/thomasxd24/gestioncaisseinterbde
